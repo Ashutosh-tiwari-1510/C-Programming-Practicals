@@ -4,7 +4,7 @@ A collection of five C programming practicals demonstrating the fundamental conc
 
 Student Information
 - Name: Ashutosh Tiwari
-- Course: B.Tech CSE (AIML)
+- Course: B.E. (AIML)
 - Subject: C Programming
 - Programming Language: C
 
