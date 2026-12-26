@@ -1,52 +1,64 @@
-#C Programming Practicals
-A collection of five C programming practicals demonstrating fundamental concepts of the C language.
+C Programming Practicals
+
+A collection of five C programming practicals demonstrating the fundamental concepts of the C language.
 
 Student Information
-- Name: Ashutosh Kumar Tiwari
-- Course: B.E. AIML
+- Name: Ashutosh Tiwari
+- Course: B.Tech CSE (AIML)
 - Subject: C Programming
 - Programming Language: C
 
 List of Practicals
-No.|            Practical Topic               | File Name
-1  | Array – Sum and Average                  | "01_array.c"
-2  | String – String Operations               | "02_string.c"
-3  | Structure – Student Information          | "03_structure.c"
-4  | Pointer – Swapping Two Numbers           | "04_pointer.c"
-5  | File Handling – Writing and Reading Files| "05_file_handling.c"
 
-Practical Descriptions
-1. Array
-Accepts five numbers from the user and calculates their sum and average using an array.
+Practical 1: Array
 
-2. String
-Performs string operations such as finding length, copying, concatenation and comparison.
+File: "01_array.c"
 
-3. Structure
-Uses a structure to store and display student information, including roll number, name and marks.
+Aim: To accept five numbers using an array and calculate their sum and average.
 
-4. Pointer
-Demonstrates pointers by swapping two numbers using their memory addresses.
+Practical 2: String
 
-5. File Handling
-Demonstrates writing data into a file and reading the stored contents.
+File: "02_string.c"
+
+Aim: To perform string operations such as length, copying, concatenation and comparison.
+
+Practical 3: Structure
+
+File: "03_structure.c"
+
+Aim: To store and display student information using a structure.
+
+Practical 4: Pointer
+
+File: "04_pointer.c"
+
+Aim: To swap two numbers using pointers.
+
+Practical 5: File Handling
+
+File: "05_file_handling.c"
+
+Aim: To write data into a file and read the stored information.
 
 Technologies Used
+
 - C Programming Language
-- GCC / Code::Blocks
+- Code::Blocks
 - GitHub
 
 How to Run
-1. Download or clone this repository.
-2. Open any ".c" file in a C compiler.
-3. Compile and run the program.
-4. Enter the required input to see the output.
+
+1. Download the repository.
+2. Open the required ".c" file in Code::Blocks.
+3. Build and run the program.
+4. Enter the required input and check the output.
 
 Learning Outcomes
+
 - Understanding arrays and strings.
-- Working with structures.
+- Learning structures in C.
 - Understanding pointers and memory addresses.
-- Performing file input and output operations.
+- Learning file handling operations.
 
 ---
 
